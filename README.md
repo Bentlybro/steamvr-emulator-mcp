@@ -76,6 +76,7 @@ vr off
 
 | | |
 |---|---|
+| [docs](docs/README.md) | an overview of all of them |
 | [docs/SETUP.md](docs/SETUP.md) | setting it up step by step, for people and agents |
 | [docs/TOOLS.md](docs/TOOLS.md) | every MCP tool and command |
 | [docs/SOMNIUM.md](docs/SOMNIUM.md) | testing a Somnium Space world |
