@@ -3,16 +3,30 @@
 Pixels here are only where things were at the time of writing. **Take a picture first, always**: pages open a little higher or lower
 depending on where the head was.
 
+## What to tell Claude
+
+Put in the name of the dreamport and what to test:
+
+> Test my dreamport **NAME** in VR with the emulator. If the emulator is off, switch it on, start SteamVR, and tell me when to start
+> Somnium. When I say I'm in: close the Steam menu, open the Somnium menu, go to Dreamport, then My Ports, pick **NAME** and enter it.
+> Then test **WHAT**. Show me pictures of anything wrong, and tell me the fps.
+
 ## Getting in
 
 1. `vr on` (SteamVR closed), `vr steamvr`.
 2. The person starts Somnium in VR and signs in themselves. Agents never type passwords.
-3. SteamVR's own menu may be open in front of the game: `press l system 150` closes it.
-4. `press r upper 150` opens Somnium's tablet.
-5. Aim at **Dreamport** on the tablet, look, click. Then the world's card. The first click on a card may only show its preview: look, and
-   click again.
-6. **Enter Dreamport**, and confirm the question about scripts if it is your own world or one the user trusts.
-7. `vr_watch` for 20 to 30 seconds to see it load.
+3. **Close the Steam menu.** It opens in front of the game, with *Resume Game* on it: `press l system 150`. Only if you see it, the same
+   button also opens it.
+4. **Open the Somnium menu:** `press r upper 150`. A tablet with icons comes up.
+5. **Dreamport** is the first icon at the top left: aim, look, click.
+6. **My Ports**, the tab at the top, next to *All Ports* and *Favorites*, has the user's own dreamports.
+7. **Click the card of the one the user named.** The first click may only show its preview: look, and click again. Not there, or two that
+   look alike? Ask, don't guess.
+8. **Enter Dreamport**, the green button at the bottom right. Somnium may ask about custom scripts: say yes for the user's own dreamport
+   or one they trust.
+9. `vr_watch` for 20 to 30 seconds to see it load. Then test what the user asked for, or do the round below.
+
+To go in again after a new upload: the user restarts Somnium, then start at step 3.
 
 ## Rules
 

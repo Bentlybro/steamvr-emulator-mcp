@@ -38,7 +38,10 @@ restarted: https://github.com/Bentlybro/steamvr-emulator-mcp, `docs/SETUP.md`.
 
 ## Somnium Space
 
-Read `docs/SOMNIUM.md` in the emulator's folder: how to get into a world, the buttons, a test round, which buttons never to touch.
+"Test my dreamport": close the Steam menu if it is open, open the Somnium menu, Dreamport, **My Ports**, the card of the one they named,
+Enter Dreamport, then test what they asked for. If they didn't say which one or what to test, ask first.
+
+Read `docs/SOMNIUM.md` in the emulator's folder: how to do each of these steps, the buttons, a test round, which buttons never to touch.
 `claude mcp get vr-emulator` shows where the folder is.
 
 ## End

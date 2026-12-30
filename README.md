@@ -23,9 +23,18 @@ Open Claude Code and paste this:
 > Set up https://github.com/Bentlybro/steamvr-emulator-mcp for me. Clone it to a permanent folder (not a temp folder), read its
 > CLAUDE.md, and follow docs/SETUP.md.
 
-Restart Claude Code afterwards. Then just ask, for example:
+Restart Claude Code afterwards.
 
-> Test my Somnium world in VR with the emulator: walk around, open the menu, and tell me what looks wrong and what the fps is.
+## Let Claude test your dreamport
+
+Close SteamVR, put in the name of your dreamport and what you want tested, and paste this:
+
+> Test my dreamport **NAME** in VR with the emulator. If the emulator is off, switch it on, start SteamVR, and tell me when to start
+> Somnium. When I say I'm in: close the Steam menu, open the Somnium menu, go to Dreamport, then My Ports, pick **NAME** and enter it.
+> Then test **WHAT**. Show me pictures of anything wrong, and tell me the fps.
+
+For **WHAT** you can say "the new door by the spawn", "every button in the menu", or just "walk around and look for anything broken".
+You start Somnium and sign in yourself. Claude does the rest.
 
 ## Set it up yourself
 
