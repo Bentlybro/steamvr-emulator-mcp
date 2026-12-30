@@ -38,7 +38,7 @@ cd steamvr-emulator-mcp
 python setup.py
 ```
 
-That puts the Python packages into `.venv`, downloads the driver and programs of this version (built by GitHub from `src`), and adds
+That puts the Python packages into `.venv`, downloads the driver and programs of this version (built from `src`), and adds
 the MCP server and a skill to Claude Code. It doesn't switch the emulator on.
 
 | | |
