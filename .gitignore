@@ -1,0 +1,11 @@
+# made by setup.py or build.bat
+.venv/
+bin/
+driver/bin/
+build/
+
+# made while it runs: pictures, learnt lasers
+data/
+pictures/
+
+__pycache__/

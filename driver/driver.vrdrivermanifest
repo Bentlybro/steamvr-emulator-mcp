@@ -1,0 +1,7 @@
+{
+	"alwaysActivate": true,
+	"name": "dreamvr",
+	"directory": "",
+	"resourceOnly": false,
+	"hmd_presence": ["*.*"]
+}

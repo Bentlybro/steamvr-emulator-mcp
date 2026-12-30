@@ -1,0 +1,42 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    permissions:
+      contents: write   # the release of a tag
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover tests
+      - name: The MCP server starts and lists its tools
+        run: python tests/list_tools.py
+      - name: Driver and programs
+        shell: cmd
+        run: call build.bat
+      - name: Pack them
+        run: python tests/pack.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: binaries
+          path: build/binaries.zip
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $made = gh release list --json tagName --jq '.[].tagName'
+          if ($made -contains $env:GITHUB_REF_NAME) { "There is a release already; it stays as it is."; exit 0 }
+          gh release create $env:GITHUB_REF_NAME build/binaries.zip --verify-tag --generate-notes

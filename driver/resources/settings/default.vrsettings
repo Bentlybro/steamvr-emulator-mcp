@@ -1,0 +1,13 @@
+{
+	"driver_dreamvr": {
+		"enable": true,
+		"loadPriority": 1000,
+		"eyeWidth": 1360,
+		"eyeHeight": 1512,
+		"hertz": 72.0,
+		"ipd": 0.063,
+		"noWindow": true,
+		"viewer": true,
+		"index": true
+	}
+}
